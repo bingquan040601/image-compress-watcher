@@ -46,17 +46,25 @@ node index.js
 └── package.json
 ```
 
+## 压缩效果
+
+实测文件体积平均减少 **50% - 80%**，画质肉眼无明显差异。
+
+| 文件      | 原始大小 | 压缩后 | 减少  |
+| --------- | -------- | ------ | ----- |
+| photo.jpg | 14.98MB  | 4.30MB | 64.1% |
+
 ## 压缩策略
 
-| 格式 | 策略 |
-|------|------|
+| 格式       | 策略                     |
+| ---------- | ------------------------ |
 | JPG / JPEG | mozjpeg 编码，quality 80 |
-| PNG | 调色板模式，quality 80 |
-| WebP | sharp 默认参数 |
+| PNG        | 调色板模式，quality 80   |
+| WebP       | sharp 默认参数           |
 
 ## 依赖
 
-| 包 | 用途 |
-|---|---|
-| [sharp](https://github.com/lovell/sharp) | 图片压缩，基于 libvips |
-| [chokidar](https://github.com/paulmillr/chokidar) | 跨平台文件监听 |
+| 包                                                | 用途                   |
+| ------------------------------------------------- | ---------------------- |
+| [sharp](https://github.com/lovell/sharp)          | 图片压缩，基于 libvips |
+| [chokidar](https://github.com/paulmillr/chokidar) | 跨平台文件监听         |
