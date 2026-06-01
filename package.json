@@ -1,0 +1,13 @@
+{
+  "name": "image-compressor",
+  "version": "1.0.0",
+  "description": "图片自动压缩监听服务",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "chokidar": "^3.6.0",
+    "sharp": "^0.33.5"
+  }
+}
